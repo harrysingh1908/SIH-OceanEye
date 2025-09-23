@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OceanEye - Real-time Ocean Hazard Monitoring & Emergency Response</title>
+    <meta name="description" content="Advanced ocean hazard monitoring platform combining crowdsourced reports, AI social media analysis, and emergency response coordination to keep coastal communities safe." />
+    <meta name="keywords" content="ocean safety, hazard monitoring, crowdsourcing, coastal emergency, AI analysis, marine safety, disaster response, real-time alerts, community safety" />
+    <meta name="author" content="OceanEye Team" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0ea5e9" />
+    
+    <!-- Content Security Policy - Disabled for development -->
+    <!-- <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://maps.googleapis.com https://maps.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://maps.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob: https://maps.googleapis.com https://maps.gstatic.com https://streetviewpixels-pa.googleapis.com; connect-src 'self' http://localhost:* ws://localhost:* https://duelbcyslgvpdmjudvmx.supabase.co wss://duelbcyslgvpdmjudvmx.supabase.co https://maps.googleapis.com https://maps.gstatic.com; frame-src 'self' https://maps.googleapis.com; object-src 'none';"> -->
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="OceanEye - Real-time Ocean Hazard Monitoring" />
+    <meta property="og:description" content="Advanced ocean hazard monitoring platform combining crowdsourced reports, AI social media analysis, and emergency response coordination to keep coastal communities safe." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://oceaneye.app" />
+    <meta property="og:image" content="https://oceaneye.app/og-image.png" />
+    <meta property="og:site_name" content="OceanEye" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@oceaneye" />
+    <meta name="twitter:creator" content="@oceaneye" />
+    <meta name="twitter:title" content="OceanEye - Real-time Ocean Hazard Monitoring" />
+    <meta name="twitter:description" content="Advanced ocean hazard monitoring platform combining crowdsourced reports, AI social media analysis, and emergency response coordination." />
+    <meta name="twitter:image" content="https://oceaneye.app/twitter-image.png" />
+
+    <!-- Preconnect to improve performance -->
+    <link rel="preconnect" href="https://duelbcyslgvpdmjudvmx.supabase.co" />
+    <link rel="preconnect" href="https://maps.googleapis.com" />
+    <link rel="preconnect" href="https://maps.gstatic.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Security headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+  </head>
+
+  <body>
+    <!-- Loading screen -->
+    <div id="loading-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%); display: flex; align-items: center; justify-content: center; z-index: 9999;">
+      <div style="text-align: center; color: white;">
+        <div style="width: 60px; height: 60px; border: 4px solid rgba(255,255,255,0.3); border-top: 4px solid white; border-radius: 50%; animation: spin 1s linear infinite; margin: 0 auto 20px;"></div>
+        <h2 style="margin: 0; font-family: system-ui, -apple-system, sans-serif; font-weight: 600; font-size: 24px;">OceanEye</h2>
+        <p style="margin: 8px 0 0; opacity: 0.9; font-family: system-ui, -apple-system, sans-serif;">Loading ocean monitoring system...</p>
+      </div>
+    </div>
+    
+    <div id="root"></div>
+    
+    <!-- Hide loading screen after app loads -->
+    <style>
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+    
+    <script>
+      // Hide loading screen when React app is ready
+      window.addEventListener('load', () => {
+        setTimeout(() => {
+          const loadingScreen = document.getElementById('loading-screen');
+          if (loadingScreen) {
+            loadingScreen.style.opacity = '0';
+            loadingScreen.style.transition = 'opacity 0.5s ease-out';
+            setTimeout(() => {
+              loadingScreen.remove();
+            }, 500);
+          }
+        }, 1000); // Minimum 1 second loading time for branding
+      });
+    </script>
+    
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

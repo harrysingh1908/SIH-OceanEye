@@ -1,0 +1,96 @@
+{
+  "expo": {
+    "name": "Create mobile app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "disaster-app",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyAJIgfC0qDO1YjX-ZtmL4fp58NQBsEmZPg"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "package": "xyz.create.CreateExpoEnvironment",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAJIgfC0qDO1YjX-ZtmL4fp58NQBsEmZPg"
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location."
+        }
+      ],
+      [
+        "expo-router",
+        {
+          "sitemap": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "resizeMode": "cover",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      ["expo-document-picker"],
+      ["expo-image-picker"],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera."
+        }
+      ],
+      ["expo-audio"],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      ["expo-video"],
+      ["expo-secure-store"],
+      ["expo-web-browser"]
+    ],
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "supabaseUrl": "https://duelbcyslgvpdmjudvmx.supabase.co",
+      "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR1ZWxiY3lzbGd2cGRtanVkdm14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgxNzQ3NTIsImV4cCI6MjA3Mzc1MDc1Mn0.l6sn67kJ6vz8w0lyvuf4MdEDGK0suWB2a7csi4PaOqI"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
