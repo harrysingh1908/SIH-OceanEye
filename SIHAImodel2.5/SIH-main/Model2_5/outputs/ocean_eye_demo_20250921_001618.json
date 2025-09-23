@@ -1,0 +1,109 @@
+{
+  "timestamp": "2025-09-21T00:16:18.188889",
+  "performance": {
+    "total_time_seconds": 46.29356908798218,
+    "total_records": 9,
+    "processing_speed": 0.1944114523314298,
+    "under_60s_target": true
+  },
+  "analysis": {
+    "hazard_distribution": {
+      "other": 6,
+      "flooding": 2
+    },
+    "severity_distribution": {
+      "ADVISORY": 6,
+      "WARNING": 2
+    }
+  },
+  "detailed_results": [
+    {
+      "url": "https://incois.gov.in/",
+      "hazard": "other",
+      "severity": "ADVISORY",
+      "confidence": 0.1,
+      "timestamp": "2025-09-21 00:15:44.639453",
+      "category": "🏛️ Government Sources",
+      "title": "!youtube Pagehttpsincois.gov.insiteassetsimagesico-linkedin.pnghttpwww.linkedin.comcompanyindian-nat"
+    },
+    {
+      "url": "https://incois.gov.in/",
+      "hazard": "other",
+      "severity": "ADVISORY",
+      "confidence": 0.1,
+      "timestamp": "2025-09-21 00:15:44.641455",
+      "category": "🏛️ Government Sources",
+      "title": "!Banner 2httpsincois.gov.inthemeimagesslider3.png Ocean Observations httpsincois.gov.insitedatainfoO"
+    },
+    {
+      "url": "https://mausam.imd.gov.in/",
+      "hazard": "other",
+      "severity": "ADVISORY",
+      "confidence": 0.1,
+      "timestamp": "2025-09-21 00:15:44.641455",
+      "category": "🏛️ Government Sources",
+      "title": "Traininghttpsmausam.imd.gov.inimd_latestcontentspdftraining_sop.pdf"
+    },
+    {
+      "url": "https://mausam.imd.gov.in/",
+      "hazard": "flooding",
+      "severity": "WARNING",
+      "confidence": 0.30000000000000004,
+      "timestamp": "2025-09-21 00:15:44.642453",
+      "category": "🏛️ Government Sources",
+      "title": "Flash Flood Bulletinhttpsmausam.imd.gov.inresponsiveflashFloodBulletin.php"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com",
+      "hazard": "other",
+      "severity": "WARNING",
+      "confidence": 0.1,
+      "timestamp": "2025-09-21 00:16:02.976628",
+      "category": "📰 News Sources",
+      "title": "Sri Lanka vs Bangladesh Live Scorehttpstimesofindia.indiatimes.comsportscricketsri-lanka-vs-banglade"
+    },
+    {
+      "url": "https://ndma.gov.in/",
+      "hazard": "other",
+      "severity": "ADVISORY",
+      "confidence": 0.1,
+      "timestamp": "2025-09-21 00:16:18.185232",
+      "category": "🚨 Emergency Sources",
+      "title": "Heatwavehttpsndma.gov.inResourcesawarenessheatwave"
+    },
+    {
+      "url": "https://ndma.gov.in/",
+      "hazard": "other",
+      "severity": "ADVISORY",
+      "confidence": 0.1,
+      "timestamp": "2025-09-21 00:16:18.185232",
+      "category": "🚨 Emergency Sources",
+      "title": "Heat Wave - Preparednesshttpsndma.gov.inResourcessign_videosheat-wave-preparedness"
+    },
+    {
+      "url": "https://ndma.gov.in/",
+      "hazard": "flooding",
+      "severity": "ADVISORY",
+      "confidence": 0.30000000000000004,
+      "timestamp": "2025-09-21 00:16:18.186239",
+      "category": "🚨 Emergency Sources",
+      "title": "Urban Floodhttpsndma.gov.inResourcessign_videosurban-flood"
+    }
+  ],
+  "data_sources": {
+    "🏛️ Government Sources": [
+      "https://incois.gov.in/",
+      "https://mausam.imd.gov.in/",
+      "https://sachet.ndma.gov.in/"
+    ],
+    "📰 News Sources": [
+      "https://www.ndtv.com",
+      "https://timesofindia.indiatimes.com",
+      "https://indianexpress.com"
+    ],
+    "🚨 Emergency Sources": [
+      "https://sachet.ndma.gov.in/",
+      "https://ndma.gov.in/"
+    ]
+  }
+}
