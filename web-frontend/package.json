@@ -1,7 +1,11 @@
 {
-  "name": "vite_react_shadcn_ts",
-  "private": true,
-  "version": "0.0.0",
+  "name": "ocean-intelligence-dashboard",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Ocean Intelligence - Real-time maritime hazard monitoring dashboard built for Smart India Hackathon 2024",
+  "keywords": ["react", "typescript", "maritime", "ocean", "sih2024", "dashboard", "tailwind"],
+  "author": "Harry Singh",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

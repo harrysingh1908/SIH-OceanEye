@@ -1,4 +1,4 @@
-# Ocean Eye Project - Git Ignore
+# Ocean Eye Model2.5 - AI Maritime Intelligence System
 
 # Python
 __pycache__/
@@ -21,6 +21,7 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
 
 # Virtual Environments
 ocean_eye_env/
@@ -28,15 +29,36 @@ venv/
 env/
 ENV/
 .venv/
+.conda/
 
-# IDE
-.vscode/
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+*.key
+*.pem
+secrets.json
+config.json
+
+# API Keys and sensitive configuration
+twitter_keys.py
+api_keys.py
+**/api_config.py
+
+# IDE and Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .idea/
 *.swp
 *.swo
 *~
+.spyderproject
+.spyproject
 
-# OS
+# OS generated files
 .DS_Store
 .DS_Store?
 ._*
@@ -45,36 +67,110 @@ ENV/
 ehthumbs.db
 Thumbs.db
 
-# Environment variables
-.env
-.env.local
-.env.production
-
-# Logs
+# Logs and debugging
 *.log
 logs/
+debug.log
+error.log
 
 # Temporary files
 *.tmp
 *.temp
+temp/
+tmp/
 
 # Docker
 .dockerignore
 
-# Output data (optional - you might want to commit some sample outputs)
+# Output data (preserve sample outputs but ignore large datasets)
 outputs/*.json
 data/*.json
-*.json
+crawled_data/
+scraped_data/
+*.csv
+*.xlsx
 
-# Model files (large files)
+# Model files and ML artifacts
 *.pkl
 *.model
 *.h5
 *.weights
+*.ckpt
+models/checkpoints/
 
-# Jupyter Notebook checkpoints
+# Jupyter Notebook
 .ipynb_checkpoints/
+*.ipynb
 
-# Cache
-.cache/
+# Testing and Coverage
+.coverage
 .pytest_cache/
+.tox/
+htmlcov/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Browser automation
+chrome_driver/
+geckodriver/
+*.crx
+
+# Cache directories
+.cache/
+.scrapy/
+__pycache__/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Distribution / packaging
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py

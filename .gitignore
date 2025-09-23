@@ -1,0 +1,69 @@
+# Ocean Intelligence - Root Level Git Ignore
+
+# Environment variables (protect sensitive information)
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# API Keys and secrets
+**/secrets.*
+**/api-keys.*
+**/*_keys.json
+**/*_config.json
+**/twitter_keys.py
+**/api_keys.py
+
+# IDE and Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Debug files
+debug-*.js
+debug-*.ts
+debug-*.py
+
+# Development artifacts
+.zencoder/
+.lovable/
+
+# Large files that shouldn't be in git
+*.zip
+*.tar.gz
+*.7z
+*.rar
+
+# Documentation builds
+docs/_build/
+site/
+
+# Project specific ignores
+mobile-frontend/
+old_*
+backup_*
+test_*
